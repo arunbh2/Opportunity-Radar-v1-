@@ -761,5 +761,19 @@
   "source": "Palladium - news",
   "first_seen": "2026-11-09",
   "score": 0
+ },
+ "8c878435627f494e": {
+  "title": "PROCUR-125428212-392",
+  "url": "https://www.tenders.gov.au/Atm/Show/3455866c-c9db-4d1e-9c85-45a1a2327df4",
+  "source": "AusTender - ATM list (DFAT agency filter is set in URL)",
+  "first_seen": "2026-11-16",
+  "score": 0
+ },
+ "ce1626ea3f971582": {
+  "title": "PROCUR-125428212-445",
+  "url": "https://www.tenders.gov.au/Atm/Show/5f927cc1-7c2a-459c-9ab1-3a4a4ae876af",
+  "source": "AusTender - ATM list (DFAT agency filter is set in URL)",
+  "first_seen": "2026-11-16",
+  "score": 0
  }
 }
