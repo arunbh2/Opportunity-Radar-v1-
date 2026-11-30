@@ -1,4 +1,4 @@
-# Opportunity Radar - 2026-11-23
+# Opportunity Radar - 2026-11-30
 
 New items this run: **0**  |  Sources with errors: 11
 

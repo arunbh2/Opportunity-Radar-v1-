@@ -796,5 +796,19 @@
   "source": "Palladium - news",
   "first_seen": "2026-11-23",
   "score": 0
+ },
+ "cf485eaaf299710f": {
+  "title": "Antarctic ATM26/1879",
+  "url": "https://www.tenders.gov.au/Atm/Show/2ce36af5-f7a1-4e18-9190-4c765b65e41d",
+  "source": "AusTender - ATM list (DFAT agency filter is set in URL)",
+  "first_seen": "2026-11-30",
+  "score": 0
+ },
+ "e14c447f4ba14339": {
+  "title": "From Climate Ambition to Scaled Investments: Forest-Positive Growth Success Stories at COP31",
+  "url": "https://thepalladiumgroup.com/news/from-climate-ambition-to-scaled-investments-forest-positive-growth-success-stories-at-cop31",
+  "source": "Palladium - news",
+  "first_seen": "2026-11-30",
+  "score": 0
  }
 }
