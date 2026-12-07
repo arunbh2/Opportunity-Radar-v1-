@@ -1,8 +1,10 @@
-# Opportunity Radar - 2026-11-30
+# Opportunity Radar - 2026-12-07
 
-New items this run: **0**  |  Sources with errors: 11
+New items this run: **1**  |  Sources with errors: 11
 
-_No new scored items this run. Quiet weeks are normal; the manual checklist below still applies._
+| Relevance | Opportunity / signal | Source | Matched terms | Link |
+|---|---|---|---|---|
+| LOW (3) | Celebrating Five Years of Community-Led HIV Care in India | Palladium - news | india | [open](https://thepalladiumgroup.com/news/celebrating-five-years-of-community-led-hiv-care-in-india) |
 
 ## Manual checklist (login-walled or bot-blocked)
 
@@ -27,7 +29,7 @@ _No new scored items this run. Quiet weeks are normal; the manual checklist belo
 - **DFAT - Business notifications**: ReadTimeout: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)
 - **DFAT - Development Procurement Pipeline**: ReadTimeout: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)
 - **ACIAR - funding and opportunities**: HTTPError: 403 Client Error: Forbidden for url: https://www.aciar.gov.au/opportunities
-- **Australian High Commission India - DAP**: HTTPError: 404 Client Error: Not Found for url: https://india.highcommission.gov.au/ndli/cooperation.html
+- **Australian High Commission India - DAP**: HTTPError: 520 Server Error: <none> for url: https://india.highcommission.gov.au/ndli/cooperation.html
 - **Australian Embassy Nepal - DAP**: HTTPError: 404 Client Error: Not Found for url: https://nepal.embassy.gov.au/kmdu/DAP.html
 - **Australian High Commission Bangladesh - DAP**: HTTPError: 404 Client Error: Not Found for url: https://bangladesh.highcommission.gov.au/daca/cooperation.html
 - **Adam Smith International - news/insights**: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))

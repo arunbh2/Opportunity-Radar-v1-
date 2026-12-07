@@ -810,5 +810,40 @@
   "source": "Palladium - news",
   "first_seen": "2026-11-30",
   "score": 0
+ },
+ "13dd50cddc6609e2": {
+  "title": "IP-INFRA TUV MB RFP",
+  "url": "https://www.tenders.gov.au/Atm/Show/e8e3248b-ea2a-4385-8412-6b4a404e999c",
+  "source": "AusTender - ATM list (DFAT agency filter is set in URL)",
+  "first_seen": "2026-12-07",
+  "score": 0
+ },
+ "28156652e7a27831": {
+  "title": "Health/PH26/18502_N",
+  "url": "https://www.tenders.gov.au/Atm/Show/586e2631-7c84-4e36-afb4-2dd40c8230f5",
+  "source": "AusTender - ATM list (DFAT agency filter is set in URL)",
+  "first_seen": "2026-12-07",
+  "score": 0
+ },
+ "b4eeb9aaf1d41c49": {
+  "title": "Celebrating Five Years of Community-Led HIV Care in India",
+  "url": "https://thepalladiumgroup.com/news/celebrating-five-years-of-community-led-hiv-care-in-india",
+  "source": "Palladium - news",
+  "first_seen": "2026-12-07",
+  "score": 3
+ },
+ "24e3932be94b198c": {
+  "title": "Partnership as Preparedness: Building Resilience Before Crisis",
+  "url": "https://thepalladiumgroup.com/news/partnership-as-preparedness-building-resilience-before-crisis",
+  "source": "Palladium - news",
+  "first_seen": "2026-12-07",
+  "score": 0
+ },
+ "9db279ed34d505d1": {
+  "title": "World AIDS Day 2026: Access That Lasts",
+  "url": "https://thepalladiumgroup.com/news/world-aids-day-2026-access-that-lasts",
+  "source": "Palladium - news",
+  "first_seen": "2026-12-07",
+  "score": 0
  }
 }
