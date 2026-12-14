@@ -1,10 +1,8 @@
-# Opportunity Radar - 2026-12-07
+# Opportunity Radar - 2026-12-14
 
-New items this run: **1**  |  Sources with errors: 11
+New items this run: **0**  |  Sources with errors: 11
 
-| Relevance | Opportunity / signal | Source | Matched terms | Link |
-|---|---|---|---|---|
-| LOW (3) | Celebrating Five Years of Community-Led HIV Care in India | Palladium - news | india | [open](https://thepalladiumgroup.com/news/celebrating-five-years-of-community-led-hiv-care-in-india) |
+_No new scored items this run. Quiet weeks are normal; the manual checklist below still applies._
 
 ## Manual checklist (login-walled or bot-blocked)
 
