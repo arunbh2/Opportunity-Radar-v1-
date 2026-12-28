@@ -1,19 +1,20 @@
-# Opportunity Radar - 2026-12-21
+# Opportunity Radar - 2026-12-28
 
-New items this run: **0**  |  Sources with errors: 11
+New items this run: **0**  |  Sources with errors: 12
 
 _No new scored items this run. Quiet weeks are normal; the manual checklist below still applies._
 
 ## Manual checklist (login-walled or bot-blocked)
 
 - [ ] [AusTender - Approaches to Market (keyword search)](https://www.tenders.gov.au/Atm/Search?SearchFrom=AtmSearchForm&KeywordTypeSearch=AllWord&Keyword=climate%20resilience%20disaster) - Tune the Keyword= parameter. Add more entries of this source with different keywords if useful.
+- [ ] [AusTender - ATM list (DFAT agency filter is set in URL)](https://www.tenders.gov.au/Atm) - Broad list; scoring filters the noise.
+- [ ] [GrantConnect - current grant opportunities](https://www.grants.gov.au/Go/List) - Maitri, CAIR and other grants appear here first.
 - [ ] [DFAT - Business notifications](https://www.dfat.gov.au/about-us/business-opportunities/business-notifications) - Earliest signal of upcoming procurements (SARIC2 appeared here).
 - [ ] [DFAT - Development Procurement Pipeline](https://www.dfat.gov.au/about-us/business-opportunities/Pages/business-opportunities) - If this page blocks the bot, it falls to the manual checklist automatically.
 - [ ] [ACIAR - funding and opportunities](https://www.aciar.gov.au/opportunities)
 - [ ] [Australian High Commission India - DAP](https://india.highcommission.gov.au/ndli/cooperation.html)
 - [ ] [Australian Embassy Nepal - DAP](https://nepal.embassy.gov.au/kmdu/DAP.html)
 - [ ] [Australian High Commission Bangladesh - DAP](https://bangladesh.highcommission.gov.au/daca/cooperation.html)
-- [ ] [Adam Smith International - news/insights](https://adamsmithinternational.com/insights/)
 - [ ] [DT Global - news](https://dt-global.com/news/)
 - [ ] [Abt Global - insights](https://www.abtglobal.com/insights)
 - [ ] [Tetra Tech International Development - news](https://intdev.tetratechasiapacific.com/category/news/)
@@ -23,14 +24,15 @@ _No new scored items this run. Quiet weeks are normal; the manual checklist belo
 
 ## Source errors (check manually this week)
 
-- **AusTender - Approaches to Market (keyword search)**: HTTPError: 404 Client Error: Not Found for url: https://www.tenders.gov.au/file-not-found?aspxerrorpath=/Atm/Search
-- **DFAT - Business notifications**: ReadTimeout: HTTPSConnectionPool(host='www.dfat.gov.au', port=443): Read timed out. (read timeout=25)
+- **AusTender - Approaches to Market (keyword search)**: HTTPError: 403 Client Error: Forbidden for url: https://www.tenders.gov.au/Atm/Search?SearchFrom=AtmSearchForm&KeywordTypeSearch=AllWord&Keyword=climate%20resilience%20disaster
+- **AusTender - ATM list (DFAT agency filter is set in URL)**: HTTPError: 403 Client Error: Forbidden for url: https://www.tenders.gov.au/Atm
+- **GrantConnect - current grant opportunities**: HTTPError: 403 Client Error: Forbidden for url: https://www.grants.gov.au/Go/List
+- **DFAT - Business notifications**: HTTPError: 403 Client Error: Forbidden for url: https://www.dfat.gov.au/about-us/business-opportunities/business-notifications
 - **DFAT - Development Procurement Pipeline**: HTTPError: 403 Client Error: Forbidden for url: https://www.dfat.gov.au/about-us/business-opportunities/Pages/business-opportunities
 - **ACIAR - funding and opportunities**: HTTPError: 403 Client Error: Forbidden for url: https://www.aciar.gov.au/opportunities
 - **Australian High Commission India - DAP**: HTTPError: 404 Client Error: Not Found for url: https://india.highcommission.gov.au/ndli/cooperation.html
 - **Australian Embassy Nepal - DAP**: HTTPError: 404 Client Error: Not Found for url: https://nepal.embassy.gov.au/kmdu/DAP.html
 - **Australian High Commission Bangladesh - DAP**: HTTPError: 404 Client Error: Not Found for url: https://bangladesh.highcommission.gov.au/daca/cooperation.html
-- **Adam Smith International - news/insights**: ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
 - **DT Global - news**: HTTPError: 404 Client Error: Not Found for url: https://dt-global.com/news/
 - **Abt Global - insights**: HTTPError: 403 Client Error: Forbidden for url: https://www.abtglobal.com/insights
 - **Tetra Tech International Development - news**: SSLError: HTTPSConnectionPool(host='intdev.tetratechasiapacific.com', port=443): Max retries exceeded with url: /category/news/ (Caused by SSLError(SSLError(1, '[SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] ssl/tls alert handshake failure (_ssl.c:1011)')))
